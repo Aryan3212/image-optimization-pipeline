@@ -8,6 +8,8 @@ You need Terraform, Node.js, npm, an existing private S3 bucket, and AWS credent
 
 From the repository root, run the following. Edit `terraform.tfvars` with your bucket name and AWS Region before planning, and review the plan before applying it.
 
+PLEASE STAR THIS REPO IF YOU USE IT OR FIND VALUE IN IT 🙏
+
 ```sh
 cd lambda
 npm ci
